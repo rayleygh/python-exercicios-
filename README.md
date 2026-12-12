@@ -1,2 +1,2 @@
-# python--repeti-o-
+# python-repetição
 repetição treinos de python
