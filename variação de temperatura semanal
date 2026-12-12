@@ -1,0 +1,25 @@
+dias = ["domingo","segunda", "terça", "quarta", "quinta", "sexta", "sabado"]
+temperaturas = []
+i=0
+for dia in dias :
+  temp = float(input(f"temperatura de {dia}:"))
+  temperaturas.append(temp)
+  
+  maior_aumento = temperaturas [i]- temperaturas[0] 
+  dia_inicio = dias [0]
+  dia_fim = dias [i]
+  
+  print("\n variação em relação ao dia anterior :")
+  
+  for i in range (1,len(temperaturas)):
+   variação = temperaturas [i]-temperaturas [i-1]
+  
+print(f"{dias[i]}: {variação:+.1f} °C")
+  
+if variação > maior_aumento :
+    maior_aumento = variação
+    dia_inicio = dias [i-1]
+    dia_fim = dias[i]
+    
+print(f"\n maior aumento:{maior_aumento: .f},°C")
+print(f"ocorreu entre {dia_inicio} e {dia_fim}")
