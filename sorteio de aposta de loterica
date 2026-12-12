@@ -1,0 +1,15 @@
+sorteados = [5,12,23,34,41,58]
+aposta = []
+
+for i in range (6) :
+  while True:
+    numero = int(input("f{i+1}º  numero (1 a 60:"))
+  
+    if numero< 1 or numero > 60:
+      print("numero fora do intervalo")
+    elif numero in aposta:
+      print("numero repetido ")
+    else:
+        
+      aposta.append(numero)
+      
