@@ -1,0 +1,21 @@
+n = int(input("quantos numeros a lista tem ?"))
+lista=[]
+
+for i in range (n):
+  numero = int(input(f"digite o {i+1}numero:"))
+  lista.append(numero)
+
+simetrica = True
+
+for i in range(len(lista)//2):
+  if lista[i] != lista[len(lista)-1-i]:
+    simetrica = False
+    
+    print("\n a lista não é simetrica:")
+    print(f"primeira diferença encontrada nas posições {i} e {len(lista)-1-i}")
+    break
+  
+  if simetrica: 
+    print("\n a lista é simetrica")
+  
+  
