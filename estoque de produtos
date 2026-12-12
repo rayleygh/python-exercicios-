@@ -1,0 +1,20 @@
+produtos = ["arroz","feijão","oleo","cafe","açucar","leite",]
+estoque = []
+
+total_estoque = 0
+repor = 0
+
+for produto in produtos :
+  qtd= int(input(f"quantidade em estoque de {produto}:"))
+  estoque.append(qtd)
+  total_estoque += qtd
+  
+  print("\n produtos que precisam de reposição")
+  
+  for i in range (len(produtos)):
+    if estoque [i]<5:
+      print(f"{produtos[i]}({estoque[i]}unidades)")
+      repor +=1 
+      
+      print("f\n quantidade de produtos que precisam de reposição: {repor} ")
+      print("f\n total de unidades em estoque :{total_estoque")
