@@ -1,0 +1,39 @@
+ votos = [0] * 3 
+nulos = 0
+
+while True :
+  voto = int(input("vote(1-Ana,2-Bruno,3-Carla,0-encerrar :")) 
+    
+  if voto == 0:
+    break
+  
+  if voto ==1 :
+    votos[0] +=1
+  elif voto ==2:
+      votos[1] +=1
+  elif voto ==3:
+      votos[2] +=1
+  else:
+      nulos+=1
+        
+  total_validos = sum(votos)
+        
+  print("\n resultado da eleição")
+  print(f"ana:{votos[0]} voto(s)")
+  print(f"bruno:{votos[1]}votos(s)")
+  print(f"carla:{votos[2]}votos(s)")
+        
+if total_validos > 0:
+    print(f"ana:{(votos[0]/total_validos)*100:.2f}%")
+    print(f"bruno:{(votos[1]/total_validos)*100:.2f}%")
+    print(f"carla:{(votos[2]/total_validos)*100:.2f}%")
+          
+    print(f"votos nulos : {nulos}")
+          
+maior = max(votos)
+if votos.count(maior)>1:
+  print("empate entre os candidatos ")
+else:
+  candidatos = ["ana","bruno","carla"]
+  eleito = candidatos [votos.index(maior)]
+  print(f"eleito: {eleito}")
