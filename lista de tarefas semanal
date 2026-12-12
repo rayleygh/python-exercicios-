@@ -1,0 +1,80 @@
+# Lista de tarefas semanal 
+
+segunda = []
+terca = []
+quarta = []
+quinta = []
+sexta = []
+sabado = []
+domingo = []
+
+while True:
+    print("\n=== AGENDA SEMANAL ===")
+    print("1 - Adicionar tarefa")
+    print("2 - Mostrar agenda")
+    print("3 - Sair")
+
+    opcao = input("Escolha uma opção: ")
+
+    if opcao == "1":
+        dia = input("Dia da semana: ").lower()
+        horario = input("Horário (HH:MM): ")
+        atividade = input("Atividade: ")
+
+        tarefa = horario + " - " + atividade
+
+        if dia == "segunda":
+            segunda.append(tarefa)
+        elif dia == "terça" or dia == "terca":
+            terca.append(tarefa)
+        elif dia == "quarta":
+            quarta.append(tarefa)
+        elif dia == "quinta":
+            quinta.append(tarefa)
+        elif dia == "sexta":
+            sexta.append(tarefa)
+        elif dia == "sábado" or dia == "sabado":
+            sabado.append(tarefa)
+        elif dia == "domingo":
+            domingo.append(tarefa)
+        else:
+            print("❌ Dia inválido!")
+            continue
+
+        print("✅ Tarefa adicionada com sucesso!")
+
+    elif opcao == "2":
+        print("\n📅 Segunda")
+        for tarefa in segunda:
+            print(tarefa)
+
+        print("\n📅 Terça")
+        for tarefa in terca:
+            print(tarefa)
+
+        print("\n📅 Quarta")
+        for tarefa in quarta:
+            print(tarefa)
+
+        print("\n📅 Quinta")
+        for tarefa in quinta:
+            print(tarefa)
+
+        print("\n📅 Sexta")
+        for tarefa in sexta:
+            print(tarefa)
+
+        print("\n📅 Sábado")
+        for tarefa in sabado:
+            print(tarefa)
+
+        print("\n📅 Domingo")
+        for tarefa in domingo:
+            print(tarefa)
+
+    elif opcao == "3":
+        print("Programa encerrado!")
+        break
+
+    else:
+        print("❌ Opção inválida!")
