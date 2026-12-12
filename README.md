@@ -1,2 +1,2 @@
-# python-repetição
-repetição treinos de python
+# python-problemas resolvidos
+treinos de python
