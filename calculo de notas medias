@@ -1,0 +1,21 @@
+pesos = [2,3,5]
+notas = []
+
+for i in range (3):
+  nota = float(input(f"digite a nota{i+1}:"))
+  notas.append(nota)
+  
+  soma_ponderada = 0
+  soma_pesos = sum(pesos)
+  
+for i in range (3):
+  soma_ponderada += notas[i] * pesos[i]
+    
+  media = soma_ponderada/soma_pesos
+    
+  print(f"\n media ponderada: {media: .2f}")
+    
+  if media>=6:
+      print("aprovado")
+  else:
+      print("reprovado")
