@@ -1,0 +1,11 @@
+lista = [10,20,30,40,50,60]
+k = int(input("digite o valor de k:"))
+k = k % len(lista)
+nova_lista = []
+
+for i in range (len(lista)):
+  
+  nova_lista.append(lista[(i-k)%len(lista)])
+  
+  print("lista original", lista)
+  print("lista gerada :", nova_lista)
