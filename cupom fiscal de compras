@@ -1,0 +1,17 @@
+produtos = ["pão","leite","queijo","cafe"]
+preços = [0.75,5.49,32.90,18.50]
+total = 0
+
+print("\n cupom fiscal")
+print("_"*40)
+
+for i in range (len(produtos)):
+  quantidade = int(input(f"quantidade de {produtos[i]}:"))
+  
+  if quantidade > 0:
+    subtotal = quantidade * preços [i]
+    total += subtotal
+    print(produtos[i],quantidade, f"R$ {subtotal : .2f}",sep = "|", end = "n")
+    
+    print("_"*40)
+    print("total",f"R${total:.2f}", sep = ":")
