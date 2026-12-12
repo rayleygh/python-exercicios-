@@ -1,0 +1,15 @@
+ = int(input("digite a quantidade de termos : "))
+fibonacci = []
+
+if n>=1:
+  fibonacci.append(0)
+  
+if n>=2:
+  fibonacci.append(1)
+  
+  for i in range (2, n):
+    fibonacci.append(fibonacci[i-1]+fibonacci[i-2])
+    
+    print("termos da sequencia : ")
+    print(*fibonacci,sep= "|")
+    print("soma dos termos:",sum(fibonacci))
